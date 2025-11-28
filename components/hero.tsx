@@ -24,7 +24,7 @@ export default function Hero() {
               transition={{ duration: 0.5, delay: 0.1 }}
               viewport={{ once: true }}
             >
-              <span className="text-sm font-medium text-primary">Built for Freelancers in Oman</span>
+              <span className="text-sm font-medium text-primary">Built to to aid aid Freelancers</span>
             </motion.div>
             <motion.h1
               className="text-5xl md:text-6xl font-bold text-foreground text-balance"
@@ -59,33 +59,34 @@ export default function Hero() {
           </motion.div>
 
           {/* Social Proof */}
-          <motion.div
-            className="space-y-3 pt-4"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.6, delay: 0.5 }}
-            viewport={{ once: true }}
-          >
-            <p className="text-sm text-foreground/60 font-medium">Trusted by freelancers across Oman</p>
-            <div className="flex items-center gap-4">
-              <div className="flex -space-x-2">
-                {[1, 2, 3, 4].map((i) => (
-                  <motion.div
-                    key={i}
-                    className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-primary/50 flex items-center justify-center border-2 border-background"
-                    initial={{ opacity: 0, scale: 0.8 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.4, delay: 0.5 + i * 0.1 }}
-                    viewport={{ once: true }}
-                  >
-                    <span className="text-xs font-bold text-primary-foreground">{i}</span>
-                  </motion.div>
-                ))}
-              </div>
-              <span className="text-sm text-foreground/70">500+ active freelancers</span>
-            </div>
-          </motion.div>
+          {/*   <motion.div */}
+          {/*     className="space-y-3 pt-4" */}
+          {/*     initial={{ opacity: 0 }} */}
+          {/*     whileInView={{ opacity: 1 }} */}
+          {/*     transition={{ duration: 0.6, delay: 0.5 }} */}
+          {/*     viewport={{ once: true }} */}
+          {/*   > */}
+          {/*     <p className="text-sm text-foreground/60 font-medium">Trusted by freelancers across Oman</p> */}
+          {/*     <div className="flex items-center gap-4"> */}
+          {/*       <div className="flex -space-x-2"> */}
+          {/*         {[1, 2, 3, 4].map((i) => ( */}
+          {/*           <motion.div */}
+          {/*             key={i} */}
+          {/*             className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-primary/50 flex items-center justify-center border-2 border-background" */}
+          {/*             initial={{ opacity: 0, scale: 0.8 }} */}
+          {/*             whileInView={{ opacity: 1, scale: 1 }} */}
+          {/*             transition={{ duration: 0.4, delay: 0.5 + i * 0.1 }} */}
+          {/*             viewport={{ once: true }} */}
+          {/*           > */}
+          {/*             <span className="text-xs font-bold text-primary-foreground">{i}</span> */}
+          {/*           </motion.div> */}
+          {/*         ))} */}
+          {/*       </div> */}
+          {/*       <span className="text-sm text-foreground/70">10+ active freelancers</span> */}
+          {/*     </div> */}
+          {/*   </motion.div> */}
         </motion.div>
+
 
         {/* Right - App Preview */}
         <motion.div

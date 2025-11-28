@@ -1,11 +1,19 @@
 "use client"
-
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Check } from "lucide-react"
 import { motion } from "framer-motion"
 
 export default function Pricing() {
+  const features = [
+    "Infinite number of clients",
+    "Unlimited projects",
+    "Quote generation",
+    "Project status board",
+    "Payment tracking",
+    "Priority support",
+  ]
+
   return (
     <section id="pricing" className="py-20 md:py-32 px-6 bg-card/30">
       <div className="max-w-4xl mx-auto">
@@ -19,7 +27,6 @@ export default function Pricing() {
           <h2 className="text-4xl md:text-5xl font-bold text-foreground text-balance">Simple, Transparent Pricing</h2>
           <p className="text-lg text-foreground/70">Choose the plan that works best for your freelance business</p>
         </motion.div>
-
         <div className="grid md:grid-cols-2 gap-6">
           {/* Monthly Plan */}
           <motion.div
@@ -40,13 +47,7 @@ export default function Pricing() {
               </div>
               <Button className="w-full rounded-full mb-8">Start Now</Button>
               <ul className="space-y-3">
-                {[
-                  "Up to 10 clients",
-                  "Unlimited projects",
-                  "Quote generation",
-                  "Project status board",
-                  "Email support",
-                ].map((feature) => (
+                {features.map((feature) => (
                   <li key={feature} className="flex items-center gap-3 text-foreground/80">
                     <Check className="w-5 h-5 text-primary flex-shrink-0" />
                     <span className="text-sm">{feature}</span>
@@ -55,7 +56,6 @@ export default function Pricing() {
               </ul>
             </Card>
           </motion.div>
-
           {/* Yearly Plan - Highlighted */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -79,13 +79,7 @@ export default function Pricing() {
               </div>
               <Button className="w-full rounded-full mb-8 bg-primary">Try Rafeeq Today</Button>
               <ul className="space-y-3">
-                {[
-                  "Up to 50 clients",
-                  "Unlimited projects",
-                  "Advanced quote templates",
-                  "Priority support",
-                  "Payment tracking",
-                ].map((feature) => (
+                {features.map((feature) => (
                   <li key={feature} className="flex items-center gap-3 text-foreground/80">
                     <Check className="w-5 h-5 text-primary flex-shrink-0" />
                     <span className="text-sm">{feature}</span>
@@ -95,7 +89,6 @@ export default function Pricing() {
             </Card>
           </motion.div>
         </div>
-
         <motion.div
           className="text-center mt-12 pt-8 border-t border-border"
           initial={{ opacity: 0 }}
@@ -103,9 +96,9 @@ export default function Pricing() {
           transition={{ duration: 0.6, delay: 0.3 }}
           viewport={{ once: true }}
         >
-          <p className="text-foreground/70 mb-4">No credit card required. Cancel anytime.</p>
+          <p className="text-foreground/70 mb-4">No credit card required.</p>
           <p className="text-sm text-foreground/60">
-            All plans include a 14-day free trial with full access to all features.
+            All plans include a 7-day free trial with full access to all features.
           </p>
         </motion.div>
       </div>
