@@ -41,26 +41,26 @@ export default function Footer() {
           </div>
 
           {/* Legal */}
-          <div>
-            <h4 className="font-bold mb-4">Legal</h4>
-            <ul className="space-y-3 text-sm text-primary-foreground/70">
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition">
-                  Privacy Policy
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition">
-                  Terms of Service
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition">
-                  Support
-                </a>
-              </li>
-            </ul>
-          </div>
+          {/* <div> */}
+          {/*   <h4 className="font-bold mb-4">Legal</h4> */}
+          {/*   <ul className="space-y-3 text-sm text-primary-foreground/70"> */}
+          {/*     <li> */}
+          {/*       <a href="#" className="hover:text-primary-foreground transition"> */}
+          {/*         Privacy Policy */}
+          {/*       </a> */}
+          {/*     </li> */}
+          {/*     <li> */}
+          {/*       <a href="#" className="hover:text-primary-foreground transition"> */}
+          {/*         Terms of Service */}
+          {/*       </a> */}
+          {/*     </li> */}
+          {/*     <li> */}
+          {/*       <a href="#" className="hover:text-primary-foreground transition"> */}
+          {/*         Support */}
+          {/*       </a> */}
+          {/*     </li> */}
+          {/*   </ul> */}
+          {/* </div> */}
 
           {/* Contact */}
           <div>
@@ -68,8 +68,8 @@ export default function Footer() {
             <div className="space-y-3 text-sm text-primary-foreground/70">
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4" />
-                <a href="mailto:hello@rafeeq.om" className="hover:text-primary-foreground transition">
-                  hello@rafeeq.om
+                <a href="mailto:orisi4business@gmail.com" className="hover:text-primary-foreground transition">
+                  orisi4business@gmail.com
                 </a>
               </div>
               <div className="flex items-center gap-2">
@@ -82,6 +82,7 @@ export default function Footer() {
 
         <div className="border-t border-primary-foreground/20 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-primary-foreground/70">
           <p>&copy; 2025 Rafeeq. All rights reserved.</p>
+          <p> Built by <a href="reesi.dev" className="underline text-primary"> Omar Al Reesi </a> </p>
           <p>Made for freelancers, by those who understand the hustle.</p>
         </div>
       </div>
